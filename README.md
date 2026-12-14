@@ -228,6 +228,9 @@ Planned extensions for this project:
   additional statistical methods.
 - Documentation: Add screenshots of important charts and dashboard
   pages.
+  ## 📊 Excel Dashboard Preview
+
+![Logistics Dashboard](Logistics_Dashboard.png)
 👨‍💻 Author
 Divyanshu Sharma
 
